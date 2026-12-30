@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WaleedSoft" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#00B8FF</item>
+        <item name="colorPrimaryVariant">#0077B6</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="android:windowBackground">#0A101D</item>
+        <item name="android:statusBarColor">#0A101D</item>
+    </style>
+</resources>
